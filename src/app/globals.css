@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&family=Poppins:wght@500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #244C38; /* Himalayan Forest Green */
+    --color-secondary: #63845A; /* Natural Leaf Green */
+    --color-bg-snow: #F7F8F3; /* Snow White background */
+    --color-earth: #806044; /* Earth Brown */
+    --color-gold: #C9A45C; /* Himalayan Gold */
+    --color-charcoal: #303630; /* Charcoal */
+    --color-maroon: #8A1E2D; /* Logo accent */
+    --font-ne-body: 'Noto Sans Devanagari', 'Inter', system-ui, -apple-system, sans-serif;
+    --font-ne-heading: 'Noto Serif Devanagari', Georgia, serif;
+    --font-en-body: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-en-heading: 'Poppins', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--color-bg-snow);
+    color: var(--color-charcoal);
+    min-height: 100vh;
+    font-family: var(--font-ne-body);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-heading { font-family: var(--font-ne-heading); }
+
+  [data-lang="en"] body, [data-lang="en"] { font-family: var(--font-en-body); }
+  [data-lang="en"] h1, [data-lang="en"] h2, [data-lang="en"] h3, [data-lang="en"] .font-heading { font-family: var(--font-en-heading); }
+}
+
+/* Custom Palette Utility Classes */
+.bg-himal-primary { background-color: #244C38; }
+.bg-himal-secondary { background-color: #63845A; }
+.bg-himal-snow { background-color: #F7F8F3; }
+.bg-himal-earth { background-color: #806044; }
+.bg-himal-gold { background-color: #C9A45C; }
+.bg-himal-charcoal { background-color: #303630; }
+
+.text-himal-primary { color: #244C38; }
+.text-himal-secondary { color: #63845A; }
+.text-himal-earth { color: #806044; }
+.text-himal-gold { color: #C9A45C; }
+.text-himal-charcoal { color: #303630; }
+
+.border-himal-primary { border-color: #244C38; }
+.border-himal-secondary { border-color: #63845A; }
+.border-himal-gold { border-color: #C9A45C; }
+.border-himal-earth { border-color: #806044; }
+
+/* WhatsApp button styling */
+.bg-whatsapp { background-color: #25D366; }
+.hover\:bg-whatsapp-dark:hover { background-color: #1EBE5D; }
+.text-whatsapp { color: #25D366; }
+
+/* Subtle mountain and leaf pattern accents */
+.himal-pattern { background-image: radial-gradient(#63845A 0.75px, transparent 0.75px); background-size: 24px 24px; background-color: #F7F8F3; }
+
+.mountain-wave { background: linear-gradient(180deg, rgba(36, 76, 56, 0.05) 0%, rgba(247, 248, 243, 0) 100%); }
+
+/* Smooth container */
+.himal-container { width: 100%; max-width: 1240px; margin-left: auto; margin-right: auto; padding-left: 1rem; padding-right: 1rem; }
+@media (min-width: 640px) { .himal-container { padding-left: 1.5rem; padding-right: 1.5rem; } }
